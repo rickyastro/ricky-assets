@@ -26,6 +26,7 @@ ricky-assets/
 | `scms-homebrew-cafe-data` | SCMS Homebrew Cafe Data (Superset cookie expired, refresh needed) | Gary | [avatars/scms-homebrew-cafe-data.png](avatars/scms-homebrew-cafe-data.png) |
 | `homebrew-auto-bulk-upload` | Homebrew Auto Bulk Upload | Larry the Lobster | [avatars/homebrew-auto-bulk-upload.png](avatars/homebrew-auto-bulk-upload.png) |
 | `dev-console-alert` | Dev Console Alert | Mermaid Man | [avatars/dev-console-alert.png](avatars/dev-console-alert.png) |
+| `finance-homebrew-platform-alert` | Finance Homebrew Platform Alert | Doraemon | [avatars/finance-homebrew-platform-alert.png](avatars/finance-homebrew-platform-alert.png) |
 
 Avatar URLs follow this pattern (the repo must be public for them to load):
 

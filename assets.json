@@ -58,5 +58,11 @@
     "avatar_file": "avatars/dev-console-alert.png",
     "avatar_url": "https://raw.githubusercontent.com/rickyastro/ricky-assets/main/avatars/dev-console-alert.png",
     "webhook_env": "WEBHOOK_DEV_CONSOLE_ALERT"
+  },
+  "finance-homebrew-platform-alert": {
+    "name": "Finance Homebrew Platform Alert",
+    "avatar_file": "avatars/finance-homebrew-platform-alert.png",
+    "avatar_url": "https://raw.githubusercontent.com/rickyastro/ricky-assets/main/avatars/finance-homebrew-platform-alert.png",
+    "webhook_env": "WEBHOOK_FINANCE_HOMEBREW_PLATFORM_ALERT"
   }
 }
