@@ -64,5 +64,11 @@
     "avatar_file": "avatars/finance-homebrew-platform-alert.png",
     "avatar_url": "https://raw.githubusercontent.com/rickyastro/ricky-assets/main/avatars/finance-homebrew-platform-alert.png",
     "webhook_env": "WEBHOOK_FINANCE_HOMEBREW_PLATFORM_ALERT"
+  },
+  "so-piket-bot": {
+    "name": "SO Piket Bot",
+    "avatar_file": "avatars/so-piket-bot.png",
+    "avatar_url": "https://raw.githubusercontent.com/rickyastro/ricky-assets/main/avatars/so-piket-bot.png",
+    "webhook_env": "WEBHOOK_SO_PIKET_BOT"
   }
 }
