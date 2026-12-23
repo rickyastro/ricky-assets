@@ -28,6 +28,7 @@ ricky-assets/
 | `dev-console-alert` | Dev Console Alert | Mermaid Man | [avatars/dev-console-alert.png](avatars/dev-console-alert.png) |
 | `finance-homebrew-platform-alert` | Finance Homebrew Platform Alert | Doraemon | [avatars/finance-homebrew-platform-alert.png](avatars/finance-homebrew-platform-alert.png) |
 | `so-piket-bot` | SO Piket Bot | Mrs. Puff | [avatars/so-piket-bot.png](avatars/so-piket-bot.png) |
+| `klinik-booking-bot` | Klinik Booking Bot | Doctor fish | [avatars/klinik-booking-bot.png](avatars/klinik-booking-bot.png) |
 
 Avatar URLs follow this pattern (the repo must be public for them to load):
 
