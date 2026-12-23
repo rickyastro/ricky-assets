@@ -70,5 +70,11 @@
     "avatar_file": "avatars/so-piket-bot.png",
     "avatar_url": "https://raw.githubusercontent.com/rickyastro/ricky-assets/main/avatars/so-piket-bot.png",
     "webhook_env": "WEBHOOK_SO_PIKET_BOT"
+  },
+  "klinik-booking-bot": {
+    "name": "Klinik Booking Bot",
+    "avatar_file": "avatars/klinik-booking-bot.png",
+    "avatar_url": "https://raw.githubusercontent.com/rickyastro/ricky-assets/main/avatars/klinik-booking-bot.png",
+    "webhook_env": "WEBHOOK_KLINIK_BOOKING_BOT"
   }
 }
