@@ -29,6 +29,7 @@ ricky-assets/
 | `finance-homebrew-platform-alert` | Finance Homebrew Platform Alert | Doraemon | [avatars/finance-homebrew-platform-alert.png](avatars/finance-homebrew-platform-alert.png) |
 | `so-piket-bot` | SO Piket Bot | Mrs. Puff | [avatars/so-piket-bot.png](avatars/so-piket-bot.png) |
 | `klinik-booking-bot` | Klinik Booking Bot | Doctor fish | [avatars/klinik-booking-bot.png](avatars/klinik-booking-bot.png) |
+| `homebrew-access-request` | Homebrew Access Request | Bubble Bass | [avatars/homebrew-access-request.png](avatars/homebrew-access-request.png) |
 
 Avatar URLs follow this pattern (the repo must be public for them to load):
 
