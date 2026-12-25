@@ -76,5 +76,11 @@
     "avatar_file": "avatars/klinik-booking-bot.png",
     "avatar_url": "https://raw.githubusercontent.com/rickyastro/ricky-assets/main/avatars/klinik-booking-bot.png",
     "webhook_env": "WEBHOOK_KLINIK_BOOKING_BOT"
+  },
+  "homebrew-access-request": {
+    "name": "Homebrew Access Request",
+    "avatar_file": "avatars/homebrew-access-request.png",
+    "avatar_url": "https://raw.githubusercontent.com/rickyastro/ricky-assets/main/avatars/homebrew-access-request.png",
+    "webhook_env": "WEBHOOK_HOMEBREW_ACCESS_REQUEST"
   }
 }
